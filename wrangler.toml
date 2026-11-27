@@ -1,0 +1,17 @@
+name = "zatency-edge"
+main = "src/index.ts"
+compatibility_date = "2024-11-27"
+compatibility_flags = ["nodejs_compat"]
+
+[ai]
+binding = "AI"
+
+[vars]
+ENVIRONMENT = "production"
+DEFAULT_FAST_MODEL = "@cf/meta/llama-3.2-3b-instruct"
+DEFAULT_REASONING_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+CACHE_TTL_SECONDS = "300"
+RATE_LIMIT_RPM = "120"
+MAX_PAYLOAD_BYTES = "262144"
+BLOCK_PROMPT_INJECTIONS = "true"
+REDACT_EDGE_PII = "true"
