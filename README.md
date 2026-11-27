@@ -122,7 +122,7 @@ curl -X POST http://localhost:8787/v1/chat/completions \
 | Immutable SOC 2 / HIPAA / EU AI Act edge audit log export | — | ✅ |
 
 Need dedicated Cloudflare Enterprise deployment, custom edge SLMs, or enterprise SLAs?  
-👉 **[Schedule an Architecture Session at zatency.com](https://zatency.com)**
+👉 **[Schedule an Architecture Session at zatency.com](https://zatency.com/contact)**
 
 ## License
 Licensed under the [Apache License 2.0](LICENSE).
